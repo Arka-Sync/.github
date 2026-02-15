@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.arkasync.id/img/logo/arkasyncmainlogo.png150?text=ARKA+SYNC" width="120" alt="Arka Sync Logo" />
+  <img src="https://www.arkasync.id/img/logo/arkasyncmainlogo.png" width="120" alt="Arka Sync Logo" />
   
   <h1>Arka Sync</h1>
   
