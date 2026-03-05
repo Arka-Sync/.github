@@ -28,7 +28,7 @@ We believe that technology is not just a tool, but a catalyst for growth. Whethe
 
 ##  Our Vision
 
-> *"To be the leading catalyst for digital literacy and creative economy growth in Indonesia."*
+> *"To be the leading catalyst for digital and creative economy growth in Indonesia."*
 
 We envision a future where every student, creative mind, and business owner has equal access to the digital tools they need to succeed. We are building that future, one ecosystem at a time.
 
