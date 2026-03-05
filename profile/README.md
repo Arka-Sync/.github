@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://www.arkasync.id/img/logo/arkasyncmainlogo.png" width="120" alt="Arka Sync Logo" />
   
-  <h1>Arka Sync</h1>
+  <h1>Arka Sync ID</h1>
   
   <p>
     <strong>Building the Future of Digital Ecosystems.</strong>
